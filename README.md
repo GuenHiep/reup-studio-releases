@@ -38,8 +38,9 @@ Bấm nút **`⚡ Tăng tốc AI`** ở góc trên bên phải ứng dụng đ�
 
 ### Bước 3: Lồng tiếng
 - Chọn **Chế độ lồng tiếng**:
-  - **`Gemini 3.8 Flash TTS (Cloud cảm xúc - 0% GPU)`**: Giàu cảm xúc phim ảnh, tự phân biệt giọng Nam/Nữ, không cần card rời *(cần dán Gemini API Key)*.
+  - **`Gemini 3.8 Flash TTS (Cloud cảm xúc - 0% GPU)`**: Tích hợp **Đạo diễn AI** nghe trực tiếp audio gốc để phân vai chuẩn **6 giọng nhân vật riêng biệt** (Nam trầm/trẻ, Nữ dịu dàng/đanh đá...) + cảm xúc từng câu, không cần card rời *(cần dán Gemini API Key)*.
   - **`Giọng đọc nhanh (Edge-TTS - Miễn phí 0% GPU)`**: Miễn phí 100%, không giới hạn, hỗ trợ nút **`🔊 Nghe thử`** và rất phù hợp cho video dài.
+- **Tự động cập nhật**: Mỗi lần mở app sẽ tự kiểm tra phiên bản mới từ GitHub; khi có bản cập nhật mới, chỉ cần bấm **`⬇️ Tải & Cập nhật ngay`** trong cửa sổ thông báo.
 - Chỉnh thanh âm lượng **Âm nền gốc / Giọng lồng / Nhạc nền** phía dưới khung timeline.
 
 ### Bước 4: Chỉnh sửa nhanh & Xuất video
