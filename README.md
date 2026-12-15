@@ -54,4 +54,4 @@ Bấm nút **`⚡ Tăng tốc AI`** ở góc trên bên phải ứng dụng đ�
 ---
 
 ## 📂 Nơi lưu kết quả
-- Mặc định video và file `.srt` xuất ra được lưu tại thư mục `output` (cùng tên video gốc + ngôn ngữ, ví dụ `Episode_46_Italian.mp4`). Bạn có thể đổi thư mục lưu bằng nút **`📁 Lưu vào`** trên thanh trên cùng.
+- Mặc định mỗi video xuất ra được gom gọn vào 1 thư mục con theo tên file + ngôn ngữ trong thư mục `output/` (chứa cả `.mp4` và `.srt`, ví dụ `output/Episode_46_Italian/`). Bạn có thể đổi thư mục lưu bằng nút **`📁 Lưu vào`** trên thanh trên cùng.
