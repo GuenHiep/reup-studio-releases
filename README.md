@@ -6,9 +6,11 @@
 
 ## 📥 Tải về & Cài đặt (Không cần cài Python)
 
-1. Vào mục **[Releases](../../releases/latest)** ở cột bên phải và tải file **`ReupStudio-v1.0.0-win64.zip`**.
-2. Giải nén ra một thư mục bất kỳ (ví dụ: `D:\ReupStudio`).
-3. Nháy đúp vào **`ReupStudio.exe`** để mở ứng dụng *(nếu Windows SmartScreen hiện cảnh báo lần đầu, bấm **More info → Run anyway**)*.
+1. Vào **[bản phát hành mới nhất](../../releases/latest)** và tải bộ cài **`ReupStudio-Setup-v<phiên-bản>-win64.exe`**.
+2. Mở bộ cài và làm theo hướng dẫn. Bộ cài đặt ứng dụng cho tài khoản Windows hiện tại.
+3. Mở **Reup Studio** từ menu Start.
+
+Bản ZIP v1.0.1 vẫn có trên trang phát hành để phục vụ cập nhật trong ứng dụng từ các bản portable cũ.
 
 > **Yêu cầu hệ thống:** Windows 10/11 (64-bit), RAM từ 8 GB trở lên, có kết nối mạng (không bắt buộc card đồ họa rời).
 
@@ -40,7 +42,7 @@ Bấm nút **`⚡ Tăng tốc AI`** ở góc trên bên phải ứng dụng đ�
 - Chọn **Chế độ lồng tiếng**:
   - **`Gemini 3.8 Flash TTS (Cloud cảm xúc - 0% GPU)`**: Tích hợp **Đạo diễn AI** nghe trực tiếp audio gốc để phân vai chuẩn **6 giọng nhân vật riêng biệt** (Nam trầm/trẻ, Nữ dịu dàng/đanh đá...) + cảm xúc từng câu, không cần card rời *(cần dán Gemini API Key)*.
   - **`Giọng đọc nhanh (Edge-TTS - Miễn phí 0% GPU)`**: Miễn phí 100%, không giới hạn, hỗ trợ nút **`🔊 Nghe thử`** và rất phù hợp cho video dài.
-- **Tự động cập nhật**: Mỗi lần mở app sẽ tự kiểm tra phiên bản mới từ GitHub; khi có bản cập nhật mới, chỉ cần bấm **`⬇️ Tải & Cập nhật ngay`** trong cửa sổ thông báo.
+- **Cập nhật**: Ứng dụng kiểm tra phiên bản mới trên GitHub khi khởi động. Nếu thông báo cập nhật mở trang phát hành, tải và chạy bộ cài mới để cập nhật.
 - Chỉnh thanh âm lượng **Âm nền gốc / Giọng lồng / Nhạc nền** phía dưới khung timeline.
 
 ### Bước 4: Chỉnh sửa nhanh & Xuất video
