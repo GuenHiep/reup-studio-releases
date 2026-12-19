@@ -6,11 +6,11 @@
 
 ## 📥 Tải về & Cài đặt (Không cần cài Python)
 
-1. Vào **[bản phát hành mới nhất](../../releases/latest)** và tải bộ cài **`ReupStudio-Setup-v<phiên-bản>-win64.exe`**.
+1. Vào **[bản phát hành mới nhất](../../releases/latest)** và tải bộ cài **`ReupStudio-Setup-v1.0.2-win64.exe`**.
 2. Mở bộ cài và làm theo hướng dẫn. Bộ cài đặt ứng dụng cho tài khoản Windows hiện tại.
 3. Mở **Reup Studio** từ menu Start.
 
-Bản ZIP v1.0.1 vẫn có trên trang phát hành để phục vụ cập nhật trong ứng dụng từ các bản portable cũ.
+Bản ZIP `ReupStudio-v1.0.2-win64.zip` vẫn có trên trang phát hành để phục vụ cập nhật trong ứng dụng từ các bản portable cũ.
 
 > **Yêu cầu hệ thống:** Windows 10/11 (64-bit), RAM từ 8 GB trở lên, có kết nối mạng (không bắt buộc card đồ họa rời).
 
@@ -20,7 +20,7 @@ Bản ZIP v1.0.1 vẫn có trên trang phát hành để phục vụ cập nhậ
 
 Bấm nút **`⚡ Tăng tốc AI`** ở góc trên bên phải ứng dụng để dán khóa miễn phí (chỉ cần làm 1 lần):
 - **Groq API Key** *(miễn phí tại [console.groq.com](https://console.groq.com))*: Tách lời thoại tự động siêu nhanh (~5 giây cho video 2 phút, ~25 giây cho video 2 tiếng).
-- **Gemini API Key** *(miễn phí tại [aistudio.google.com/apikey](https://aistudio.google.com/apikey))*: Dùng cho dịch phụ đề mượt theo ngữ cảnh và chế độ lồng tiếng giàu cảm xúc **Gemini 3.8 Flash TTS (0% GPU)**.
+- **Gemini API Key** *(miễn phí tại [aistudio.google.com/apikey](https://aistudio.google.com/apikey))*: Có thể dán **nhiều key** (mỗi dòng 1 key để tự xoay vòng). Dùng cho dịch phụ đề mượt theo ngữ cảnh và chế độ lồng tiếng giàu cảm xúc **Gemini 3.8 Flash-Lite TTS (tiết kiệm 33%, 0% GPU)** hoặc **Flash TTS (Phòng thu)**.
 - **Đăng nhập Gemini Web** *(tùy chọn)*: Nếu muốn dịch miễn phí không giới hạn qua Chrome, bấm nút **`🔑 Mở trình duyệt đăng nhập Gemini`** và đăng nhập Google 1 lần.
 
 ---
@@ -40,18 +40,19 @@ Bấm nút **`⚡ Tăng tốc AI`** ở góc trên bên phải ứng dụng đ�
 
 ### Bước 3: Lồng tiếng
 - Chọn **Chế độ lồng tiếng**:
-  - **`Gemini 3.8 Flash TTS (Cloud cảm xúc - 0% GPU)`**: Tích hợp **Đạo diễn AI** nghe trực tiếp audio gốc để phân vai chuẩn **6 giọng nhân vật riêng biệt** (Nam trầm/trẻ, Nữ dịu dàng/đanh đá...) + cảm xúc từng câu, không cần card rời *(cần dán Gemini API Key)*.
+  - **`Gemini 3.8 Flash-Lite TTS (Tiết kiệm 33% • 0% GPU)`** / **`Flash TTS (Phòng thu)`**: Tích hợp **Đạo diễn AI** nghe trực tiếp audio gốc để phân vai chuẩn **6 giọng nhân vật riêng biệt** + cảm xúc từng câu; tự gộp câu cùng người nói, lưu cache audio trên máy, hỗ trợ xoay vòng nhiều API key và tự bù bằng Edge-TTS nếu hết hạn mức ngày.
   - **`Giọng đọc nhanh (Edge-TTS - Miễn phí 0% GPU)`**: Miễn phí 100%, không giới hạn, hỗ trợ nút **`🔊 Nghe thử`** và rất phù hợp cho video dài.
 - **Cập nhật**: Ứng dụng kiểm tra phiên bản mới trên GitHub khi khởi động. Nếu thông báo cập nhật mở trang phát hành, tải và chạy bộ cài mới để cập nhật.
 - Chỉnh thanh âm lượng **Âm nền gốc / Giọng lồng / Nhạc nền** phía dưới khung timeline.
 
-### Bước 4: Chỉnh sửa nhanh & Xuất video
-- Dùng thanh chỉnh sửa ngay dưới video để:
-  - **✂️ Cắt đoạn**: kéo 2 mép xanh trên thanh timeline hoặc bấm **Đặt đầu / Đặt cuối**.
+### Bước 4: Chỉnh sửa nhanh, Lưu Setting & Xuất video
+- Dùng giao diện timeline phong cách **CapCut** ngay dưới video để:
+  - **✂️ Cắt đoạn & hoàn tác (`↩ Hoàn tác` / `Ctrl+Z`)**: kéo 2 mép trên thanh timeline, cắt/ghép nhiều đoạn, chỉnh zoom (`50%–160%`) nằm gọn trong khung đen 2D đối xứng.
+  - **✨ Hiệu ứng & CTA**: viền bo góc video, lớp phủ PNG/MP4, hộp nền phụ đề đa màu, kéo thả căn giữa tự hít cho chữ CTA & mũi tên.
+  - **💾 Lưu Setting & `⚡ Edit theo Setting`**: lưu cấu hình dùng lại cho hàng loạt video mới (tự quét lại logo & phụ đề đúng theo từng video).
   - **⚡ Dựng nhanh**: bấm 1 chạm để bật **Lật ngang + Phóng to 106% + Tốc độ 1.05×**.
   - **🎬 Hook mở đầu**: tua tới cảnh cao trào → bấm **`Lấy mốc này`** → chọn `2–5 giây` để tự cắt đoạn cao trào ghép lên đầu video.
-  - **🎨 Màu sắc**: chọn nhanh preset (*Rực rỡ, Điện ảnh, Ấm áp, Đen trắng*) hoặc kéo sáng/tương phản/độ màu.
-- Bấm **`Xuất video`**. Khi xuất xong, video sẽ tự mở ngay trong tab **`✅ Xem kết quả`** — bạn có thể xem luôn và bấm **`✏️ Sửa tiếp`** nếu muốn tinh chỉnh thêm.
+  - **👁️ Xem trước** toàn bộ chỉnh sửa & lồng tiếng trước khi bấm **`Xuất video`**. Khi xuất xong, video tự mở ngay trong tab **`✅ Xem kết quả`** (chuẩn Facebook `SAR 1:1`, cân bằng âm lượng `-15 LUFS`) và có thể bấm nút **`output`** trên thanh trên cùng để mở thẳng thư mục kết quả.
 
 ---
 
