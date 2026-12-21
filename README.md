@@ -6,11 +6,11 @@
 
 ## 📥 Tải về & Cài đặt (Không cần cài Python)
 
-1. Vào **[bản phát hành mới nhất](../../releases/latest)** và tải bộ cài **`ReupStudio-Setup-v1.0.2-win64.exe`**.
+1. Vào **[bản phát hành mới nhất](../../releases/latest)** và tải bộ cài **`ReupStudio-Setup-v1.0.3-win64.exe`**.
 2. Mở bộ cài và làm theo hướng dẫn. Bộ cài đặt ứng dụng cho tài khoản Windows hiện tại.
 3. Mở **Reup Studio** từ menu Start.
 
-Bản ZIP `ReupStudio-v1.0.2-win64.zip` vẫn có trên trang phát hành để phục vụ cập nhật trong ứng dụng từ các bản portable cũ.
+Bản ZIP `ReupStudio-v1.0.3-win64.zip` vẫn có trên trang phát hành để phục vụ cập nhật trong ứng dụng từ các bản portable cũ.
 
 > **Yêu cầu hệ thống:** Windows 10/11 (64-bit), RAM từ 8 GB trở lên, có kết nối mạng (không bắt buộc card đồ họa rời).
 
@@ -40,15 +40,15 @@ Bấm nút **`⚡ Tăng tốc AI`** ở góc trên bên phải ứng dụng đ�
 
 ### Bước 3: Lồng tiếng
 - Chọn **Chế độ lồng tiếng**:
-  - **`Gemini 3.8 Flash-Lite TTS (Tiết kiệm 33% • 0% GPU)`** / **`Flash TTS (Phòng thu)`**: Tích hợp **Đạo diễn AI** nghe trực tiếp audio gốc để phân vai chuẩn **6 giọng nhân vật riêng biệt** + cảm xúc từng câu; tự gộp câu cùng người nói, lưu cache audio trên máy, hỗ trợ xoay vòng nhiều API key và tự bù bằng Edge-TTS nếu hết hạn mức ngày.
+  - **`Gemini 3.8 Flash-Lite TTS (Tiết kiệm 33% • 0% GPU)`** / **`Flash TTS (Phòng thu)`**: Tích hợp **Đạo diễn AI** nghe audio gốc theo từng lô (hỗ trợ cả phim dài) + nhận diện cao độ `pYIN` và tùy chọn **khóa 1 giọng Nam + 1 giọng Nữ xuyên suốt phim** để ổn định, không lẫn giọng; tự gộp câu cùng người nói, lưu cache audio trên máy, hỗ trợ xoay vòng nhiều API key và tự bù bằng Edge-TTS đúng giới tính nếu hết hạn mức ngày.
   - **`Giọng đọc nhanh (Edge-TTS - Miễn phí 0% GPU)`**: Miễn phí 100%, không giới hạn, hỗ trợ nút **`🔊 Nghe thử`** và rất phù hợp cho video dài.
 - **Cập nhật**: Ứng dụng kiểm tra phiên bản mới trên GitHub khi khởi động. Nếu thông báo cập nhật mở trang phát hành, tải và chạy bộ cài mới để cập nhật.
 - Chỉnh thanh âm lượng **Âm nền gốc / Giọng lồng / Nhạc nền** phía dưới khung timeline.
 
 ### Bước 4: Chỉnh sửa nhanh, Lưu Setting & Xuất video
 - Dùng giao diện timeline phong cách **CapCut** ngay dưới video để:
-  - **✂️ Cắt đoạn & hoàn tác (`↩ Hoàn tác` / `Ctrl+Z`)**: kéo 2 mép trên thanh timeline, cắt/ghép nhiều đoạn, chỉnh zoom (`50%–160%`) nằm gọn trong khung đen 2D đối xứng.
-  - **✨ Hiệu ứng & CTA**: viền bo góc video, lớp phủ PNG/MP4, hộp nền phụ đề đa màu, kéo thả căn giữa tự hít cho chữ CTA & mũi tên.
+  - **✂️ Cắt đoạn & Cắt gọn**: nhập số trơn tự hiểu là phút (vd `5` → `05:00`), bấm **`✂️ Cắt hẳn đoạn đã lược bỏ`** để bỏ hẳn phần thừa khỏi timeline (không ghi đè file gốc, có **`↩ Hoàn tác` / `Ctrl+Z`**).
+  - **✨ Hiệu ứng, kiểu Lucas 4:3 & CTA**: 1 click **`🎬 Áp kiểu Lucas`** (nền `#0e1721`, thanh tiêu đề `PART` + Serif đậm, viền vàng `2px`, CTA vàng + mũi tên xanh), viền bo góc video, lớp phủ PNG/MP4, hộp nền phụ đề đa màu.
   - **💾 Lưu Setting & `⚡ Edit theo Setting`**: lưu cấu hình dùng lại cho hàng loạt video mới (tự quét lại logo & phụ đề đúng theo từng video).
   - **⚡ Dựng nhanh**: bấm 1 chạm để bật **Lật ngang + Phóng to 106% + Tốc độ 1.05×**.
   - **🎬 Hook mở đầu**: tua tới cảnh cao trào → bấm **`Lấy mốc này`** → chọn `2–5 giây` để tự cắt đoạn cao trào ghép lên đầu video.
